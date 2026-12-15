@@ -9,7 +9,8 @@
 ## Today
 
 <!-- price-diff:start -->
-_The first run will fill this section with today's snapshot diff._
+**2026-12-16** — 5207 priced models tracked (source: litellm)
+_No same-source snapshot to diff against (first run or source switched) — baseline saved._
 <!-- price-diff:end -->
 
 > Rules: every priced model from the [LiteLLM community price file](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json) (5,000+ models, all providers), snapshotted daily; diff vs the previous snapshot.
