@@ -4,7 +4,7 @@
 
 ![daily workflow](https://github.com/ikoobee/llm-price-archive/actions/workflows/daily.yml/badge.svg) ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 
-**中文**：大模型 API 价格每日归档——全厂商价格快照 + 变价追踪，每日自动更新。数据越积越值钱：这里是唯一的每日粒度价格历史。
+[中文文档](README.zh-CN.md) · English
 
 ## Today
 
