@@ -11,26 +11,24 @@
 ## 今日价格动态
 
 <!-- price-diff:start -->
-**2026-12-18** — 5286 priced models tracked (source: litellm)
-🆕 **New models: 22** · 📉 **Drops: 1** · 📈 **Increases: 1** · 🚪 Removed: 0
+**2026-12-19** — 5294 priced models tracked (source: litellm)
+🆕 **New models: 8** · 📉 **Drops: 1** · 📈 **Increases: 1** · 🚪 Removed: 0
 
-**New models** (top 10 shown)
-- `crusoe/Qwen/Qwen3.8-27B` — in $0.25 · out $2/1M
-- `crusoe/deepseek-ai/DeepSeek-V4.1-Flash` — in $0.29 · out $1.2/1M
-- `crusoe/deepseek-ai/DeepSeek-V4.1-Flash-1214` — in $0.29 · out $1.2/1M
-- `crusoe/google/gemma-4-31b-it` — in $0.14 · out $0.4/1M
-- `crusoe/nvidia/NVIDIA-Nemotron-3.5-Super-VL` — in $0.1 · out $0.4/1M
-- `crusoe/nvidia/Nemotron-3-Nano-Omni-Reasoning-30B-A3B` — in $0.3 · out $1.83/1M
-- `crusoe/nvidia/Nemotron-3.5-Lightning-30B-A3B` — in $0.05 · out $0.2/1M
-- `crusoe/zai-org/GLM-5.3` — in $1.4 · out $4.4/1M
-- `crusoe/zai-org/GLM-5.3-Flash` — in $0.15 · out $0.5/1M
-- `crusoe/zai-org/GLM-5.4` — in $1.4 · out $4.4/1M
+**New models**
+- `databricks/databricks-deepseek-v4-1-flash-1214-fast` — in $0.5 · out $2/1M
+- `fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot` — in $0.0375 · out $0.15/1M
+- `gemini/gemini-4-helium-eap` — in $1.5 · out $7.5/1M
+- `gemini/gemini-helium` — in $1.5 · out $7.5/1M
+- `github_copilot/gemini-helium` — in $1.5 · out $7.5/1M
+- `vertex_ai/gemini-helium` — in $1.5 · out $7.5/1M
+- `wandb/Qwen/Qwen4-35B-A3B` — in $0.06 · out $0.36/1M
+- `wandb/deepseek-ai/DeepSeek-V4.1-Flash-1214` — in $0.15 · out $0.6/1M
 
 **Price drops**
-- `crusoe/openai/gpt-oss-120b` — in $0.8→$0.05/1M · out $0.8→$0.25/1M · −68.8%
+- `databricks/databricks-deepseek-v4-1-flash-1214` — in $0.3→$0.25/1M · out $1.2→$1/1M · −16.7%
 
 **Price increases**
-- `novita/qwen/qwen-mt-plus` — in $0.25→$0.259/1M · out $0.75→$0.775/1M · +3.6%
+- `databricks/system.ai.gpt-6-3-astra` — in $8→$8/1M · out $40→$40/1M · +0.0%
 <!-- price-diff:end -->
 
 > 规则：[LiteLLM 社区价格文件](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json)（5000+ 型号，覆盖全部主流厂商）每日快照，与上一快照比对。
