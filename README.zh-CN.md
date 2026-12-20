@@ -11,24 +11,13 @@
 ## 今日价格动态
 
 <!-- price-diff:start -->
-**2026-12-19** — 5294 priced models tracked (source: litellm)
-🆕 **New models: 8** · 📉 **Drops: 1** · 📈 **Increases: 1** · 🚪 Removed: 0
+**2026-12-20** — 5297 priced models tracked (source: litellm)
+🆕 **New models: 3** · 📉 **Drops: 0** · 📈 **Increases: 0** · 🚪 Removed: 0
 
 **New models**
-- `databricks/databricks-deepseek-v4-1-flash-1214-fast` — in $0.5 · out $2/1M
-- `fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot` — in $0.0375 · out $0.15/1M
-- `gemini/gemini-4-helium-eap` — in $1.5 · out $7.5/1M
-- `gemini/gemini-helium` — in $1.5 · out $7.5/1M
-- `github_copilot/gemini-helium` — in $1.5 · out $7.5/1M
-- `vertex_ai/gemini-helium` — in $1.5 · out $7.5/1M
-- `wandb/Qwen/Qwen4-35B-A3B` — in $0.06 · out $0.36/1M
-- `wandb/deepseek-ai/DeepSeek-V4.1-Flash-1214` — in $0.15 · out $0.6/1M
-
-**Price drops**
-- `databricks/databricks-deepseek-v4-1-flash-1214` — in $0.3→$0.25/1M · out $1.2→$1/1M · −16.7%
-
-**Price increases**
-- `databricks/system.ai.gpt-6-3-astra` — in $8→$8/1M · out $40→$40/1M · +0.0%
+- `bivia/bivia` — in $0.042 · out $0/1M
+- `bivia/dec-1` — in $0.042 · out $0/1M
+- `fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast` — in $0.15 · out $0.5/1M
 <!-- price-diff:end -->
 
 > 规则：[LiteLLM 社区价格文件](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json)（5000+ 型号，覆盖全部主流厂商）每日快照，与上一快照比对。
