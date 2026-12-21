@@ -11,13 +11,8 @@
 ## 今日价格动态
 
 <!-- price-diff:start -->
-**2026-12-20** — 5297 priced models tracked (source: litellm)
-🆕 **New models: 3** · 📉 **Drops: 0** · 📈 **Increases: 0** · 🚪 Removed: 0
-
-**New models**
-- `bivia/bivia` — in $0.042 · out $0/1M
-- `bivia/dec-1` — in $0.042 · out $0/1M
-- `fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast` — in $0.15 · out $0.5/1M
+**2026-12-21** — 5297 priced models tracked (source: litellm)
+🆕 **New models: 0** · 📉 **Drops: 0** · 📈 **Increases: 0** · 🚪 Removed: 0
 <!-- price-diff:end -->
 
 > 规则：[LiteLLM 社区价格文件](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json)（5000+ 型号，覆盖全部主流厂商）每日快照，与上一快照比对。
