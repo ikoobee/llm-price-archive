@@ -11,8 +11,25 @@
 ## 今日价格动态
 
 <!-- price-diff:start -->
-**2026-12-21** — 5297 priced models tracked (source: litellm)
-🆕 **New models: 0** · 📉 **Drops: 0** · 📈 **Increases: 0** · 🚪 Removed: 0
+**2026-12-22** — 5333 priced models tracked (source: litellm)
+🆕 **New models: 37** · 📉 **Drops: 0** · 📈 **Increases: 3** · 🚪 Removed: 1
+
+**New models** (top 10 shown)
+- `anthropic.claude-opus-5-6` — in $4 · out $20/1M
+- `anthropic.claude-sonnet-5-6` — in $2 · out $10/1M
+- `azure_ai/claude-opus-5-6` — in $4 · out $20/1M
+- `azure_ai/claude-sonnet-5-6` — in $2 · out $10/1M
+- `bedrock/claude_platform/claude-opus-5-6` — in $4 · out $20/1M
+- `bedrock/claude_platform/claude-sonnet-5-6` — in $2 · out $10/1M
+- `bedrock/us-gov-east-1/anthropic.claude-opus-5-6` — in $4.8 · out $24/1M
+- `bedrock/us-gov-east-1/anthropic.claude-sonnet-5-6` — in $2.4 · out $12/1M
+- `bedrock/us-gov-west-1/anthropic.claude-opus-5-6` — in $4.8 · out $24/1M
+- `bedrock/us-gov-west-1/anthropic.claude-sonnet-5-6` — in $2.4 · out $12/1M
+
+**Price increases**
+- `fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast` — in $0.15→$0.375/1M · out $0.5→$1.25/1M · +150.0%
+- `azure/eu/gpt-6.3-astra` — in $8.8→$9.6/1M · out $44→$48/1M · +9.1%
+- `azure/apac/gpt-6.3-astra` — in $8.8→$9.6/1M · out $44→$48/1M · +9.1%
 <!-- price-diff:end -->
 
 > 规则：[LiteLLM 社区价格文件](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json)（5000+ 型号，覆盖全部主流厂商）每日快照，与上一快照比对。
