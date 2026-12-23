@@ -9,25 +9,26 @@
 ## Today
 
 <!-- price-diff:start -->
-**2026-12-22** — 5333 priced models tracked (source: litellm)
-🆕 **New models: 37** · 📉 **Drops: 0** · 📈 **Increases: 3** · 🚪 Removed: 1
+**2026-12-23** — 5342 priced models tracked (source: litellm)
+🆕 **New models: 9** · 📉 **Drops: 1** · 📈 **Increases: 2** · 🚪 Removed: 0
 
-**New models** (top 10 shown)
-- `anthropic.claude-opus-5-6` — in $4 · out $20/1M
-- `anthropic.claude-sonnet-5-6` — in $2 · out $10/1M
-- `azure_ai/claude-opus-5-6` — in $4 · out $20/1M
-- `azure_ai/claude-sonnet-5-6` — in $2 · out $10/1M
-- `bedrock/claude_platform/claude-opus-5-6` — in $4 · out $20/1M
-- `bedrock/claude_platform/claude-sonnet-5-6` — in $2 · out $10/1M
-- `bedrock/us-gov-east-1/anthropic.claude-opus-5-6` — in $4.8 · out $24/1M
-- `bedrock/us-gov-east-1/anthropic.claude-sonnet-5-6` — in $2.4 · out $12/1M
-- `bedrock/us-gov-west-1/anthropic.claude-opus-5-6` — in $4.8 · out $24/1M
-- `bedrock/us-gov-west-1/anthropic.claude-sonnet-5-6` — in $2.4 · out $12/1M
+**New models**
+- `anthropic_google_cloud/claude-opus-5-6` — in $4 · out $20/1M
+- `anthropic_google_cloud/claude-sonnet-5-6` — in $2 · out $10/1M
+- `azure/gpt-image-2.6-flare` — in $5 · out —/1M
+- `azure/gpt-image-2.6-sunburst` — in $5 · out —/1M
+- `mistral/deepseek-v4-1-flash-1214` — in $0.3 · out $1.2/1M
+- `vertex_ai/claude-opus-5-6` — in $4 · out $20/1M
+- `vertex_ai/claude-opus-5-6@default` — in $4 · out $20/1M
+- `vertex_ai/claude-sonnet-5-6` — in $2 · out $10/1M
+- `vertex_ai/claude-sonnet-5-6@default` — in $2 · out $10/1M
+
+**Price drops**
+- `databricks/system.ai.claude-sonnet-5-6` — in $2→$2/1M · out $10→$10/1M · −0.0%
 
 **Price increases**
-- `fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast` — in $0.15→$0.375/1M · out $0.5→$1.25/1M · +150.0%
-- `azure/eu/gpt-6.3-astra` — in $8.8→$9.6/1M · out $44→$48/1M · +9.1%
-- `azure/apac/gpt-6.3-astra` — in $8.8→$9.6/1M · out $44→$48/1M · +9.1%
+- `databricks/system.ai.gemini-helium` — in $1.5→$1.5/1M · out $7.5→$7.5/1M · +0.0%
+- `databricks/system.ai.claude-opus-5-6` — in $4→$4/1M · out $20→$20/1M · +0.0%
 <!-- price-diff:end -->
 
 > Rules: every priced model from the [LiteLLM community price file](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json) (5,000+ models, all providers), snapshotted daily; diff vs the previous snapshot.
