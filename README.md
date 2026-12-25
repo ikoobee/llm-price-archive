@@ -9,35 +9,35 @@
 ## Today
 
 <!-- price-diff:start -->
-**2026-12-24** — 5407 priced models tracked (source: litellm)
-🆕 **New models: 65** · 📉 **Drops: 6** · 📈 **Increases: 5** · 🚪 Removed: 0
+**2026-12-25** — 5534 priced models tracked (source: litellm)
+🆕 **New models: 132** · 📉 **Drops: 16** · 📈 **Increases: 1** · 🚪 Removed: 5
 
 **New models** (top 10 shown)
-- `abliteration/abliterated-model-large-flash-v2` — in $1 · out $2/1M
-- `abliteration/arlen-1` — in $3 · out $10/1M
-- `coreweave/MiniMaxAI/MiniMax-M3` — in $0.23 · out $0.96/1M
-- `coreweave/Qwen/Qwen3.6-35B-A3B` — in $0.1 · out $0.89/1M
-- `coreweave/Qwen/Qwen3.8-27B` — in $0.2 · out $1.25/1M
-- `coreweave/Qwen/Qwen4-35B-A3B` — in $0.06 · out $0.36/1M
-- `coreweave/deepseek-ai/DeepSeek-V3.1` — in $0.5 · out $1.5/1M
-- `coreweave/deepseek-ai/DeepSeek-V4-Flash-0731` — in $0.06 · out $0.18/1M
-- `coreweave/deepseek-ai/DeepSeek-V4-Pro-0813` — in $1.27 · out $3.96/1M
-- `coreweave/deepseek-ai/DeepSeek-V4.1-Flash` — in $0.13 · out $0.59/1M
+- `empiriolabs/ernie-5-5-flash-preview` — in $0.21 · out $0.8475/1M
+- `empiriolabs/ernie-light-dt-1-0` — in $0.8475 · out $2.955/1M
+- `empiriolabs/fugu-max-v2-0` — in $1 · out $4.5/1M
+- `empiriolabs/muse-glimmer-1-5-30b` — in $0.15 · out $0.6/1M
+- `empiriolabs/unlimited-ocr-2` — in $0.15 · out $0.6/1M
+- `empiriolabs/unlimited-svg` — in $0.3 · out $1.2/1M
+- `fireworks_ai/accounts/fireworks/models/glm-5p4` — in $1.4 · out $4.4/1M
+- `in.anthropic.claude-haiku-4-5-20251001-v1:0` — in $1.1 · out $5.5/1M
+- `oathbreaker/oathbreaker-glm-5.4` — in $3 · out $4/1M
+- `opencode/amazon-ergo-1.0` — in $1.1 · out $3.3/1M
 
-**Price drops**
-- `wandb/Qwen/Qwen3.8-27B` — in $0.4→$0.2/1M · out $3→$1.25/1M · −50.0%
-- `wandb/deepseek-ai/DeepSeek-V4.1-Flash-1017` — out $1.2→$0.6/1M · −50.0%
-- `wandb/deepseek-ai/DeepSeek-V4-Flash-0731` — in $0.13→$0.06/1M · out $0.27→$0.18/1M · −33.3%
-- `wandb/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B` — in $0.07→$0.05/1M · out $0.2→$0.16/1M · −20.0%
-- `wandb/reflection/Beam-1.0-501B-A23B` — in $0.3→$0.26/1M · −13.3%
-- `wandb/deepseek-ai/DeepSeek-V4-Pro-0813` — in $1.31→$1.27/1M · −3.1%
+**Price drops** (top 10 by relative change)
+- `empiriolabs/perplexity-advanced-deep-research` — in $12→$3/1M · out $60→$12/1M · −75.0%
+- `inferenceapis/openai/gpt-oss-120b` — in $0.2→$0.05/1M · out $0.8→$0.22/1M · −72.5%
+- `inferenceapis/gpt-oss-120b` — in $0.2→$0.05/1M · out $0.8→$0.22/1M · −72.5%
+- `inferenceapis/deepseek-flash` — in $0.4→$0.13/1M · out $1.6→$0.39/1M · −67.5%
+- `inferenceapis/deepseek-v4.1-flash` — in $0.4→$0.13/1M · out $1.6→$0.39/1M · −67.5%
+- `inferenceapis/deepseek-ai/DeepSeek-V4.1-Flash` — in $0.4→$0.13/1M · out $1.6→$0.39/1M · −67.5%
+- `empiriolabs/perplexity-deep-research` — in $4.8→$3/1M · out $19→$12/1M · −36.8%
+- `inferenceapis/glm-5.3` — in $1.82→$1.64/1M · out $5.72→$5.15/1M · −9.9%
+- `inferenceapis/zai-org/GLM-5.3` — in $1.82→$1.64/1M · out $5.72→$5.15/1M · −9.9%
+- `inferenceapis/deepseek-ai/DeepSeek-V4-Pro-0813` — in $1.72→$1.7/1M · out $5.15→$3.4/1M · −1.2%
 
 **Price increases**
-- `coralbricks/deepseek-v4.1-flash-fast-fp4` — in $0.01→$0.325/1M · out $1.2→$1.3/1M · +3150.0%
-- `coralbricks/deepseek-v4.1-flash-fast` — in $0.01→$0.325/1M · out $1.2→$1.3/1M · +3150.0%
-- `coralbricks/deepseek-v4.1-flash` — in $0.01→$0.19/1M · out $1.2→$0.6/1M · +1800.0%
-- `fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex` — out $0.3→$0.6/1M · +100.0%
-- `fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot` — out $0.15→$0.3/1M · +100.0%
+- `opencode_go/qwen3.8-flash` — out $0.47→$0.47/1M · +0.0%
 <!-- price-diff:end -->
 
 > Rules: every priced model from the [LiteLLM community price file](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json) (5,000+ models, all providers), snapshotted daily; diff vs the previous snapshot.
