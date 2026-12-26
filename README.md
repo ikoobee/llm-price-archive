@@ -9,35 +9,24 @@
 ## Today
 
 <!-- price-diff:start -->
-**2026-12-25** — 5534 priced models tracked (source: litellm)
-🆕 **New models: 132** · 📉 **Drops: 16** · 📈 **Increases: 1** · 🚪 Removed: 5
+**2026-12-26** — 5543 priced models tracked (source: litellm)
+🆕 **New models: 9** · 📉 **Drops: 0** · 📈 **Increases: 3** · 🚪 Removed: 0
 
-**New models** (top 10 shown)
-- `empiriolabs/ernie-5-5-flash-preview` — in $0.21 · out $0.8475/1M
-- `empiriolabs/ernie-light-dt-1-0` — in $0.8475 · out $2.955/1M
-- `empiriolabs/fugu-max-v2-0` — in $1 · out $4.5/1M
-- `empiriolabs/muse-glimmer-1-5-30b` — in $0.15 · out $0.6/1M
-- `empiriolabs/unlimited-ocr-2` — in $0.15 · out $0.6/1M
-- `empiriolabs/unlimited-svg` — in $0.3 · out $1.2/1M
-- `fireworks_ai/accounts/fireworks/models/glm-5p4` — in $1.4 · out $4.4/1M
-- `in.anthropic.claude-haiku-4-5-20251001-v1:0` — in $1.1 · out $5.5/1M
-- `oathbreaker/oathbreaker-glm-5.4` — in $3 · out $4/1M
-- `opencode/amazon-ergo-1.0` — in $1.1 · out $3.3/1M
-
-**Price drops** (top 10 by relative change)
-- `empiriolabs/perplexity-advanced-deep-research` — in $12→$3/1M · out $60→$12/1M · −75.0%
-- `inferenceapis/openai/gpt-oss-120b` — in $0.2→$0.05/1M · out $0.8→$0.22/1M · −72.5%
-- `inferenceapis/gpt-oss-120b` — in $0.2→$0.05/1M · out $0.8→$0.22/1M · −72.5%
-- `inferenceapis/deepseek-flash` — in $0.4→$0.13/1M · out $1.6→$0.39/1M · −67.5%
-- `inferenceapis/deepseek-v4.1-flash` — in $0.4→$0.13/1M · out $1.6→$0.39/1M · −67.5%
-- `inferenceapis/deepseek-ai/DeepSeek-V4.1-Flash` — in $0.4→$0.13/1M · out $1.6→$0.39/1M · −67.5%
-- `empiriolabs/perplexity-deep-research` — in $4.8→$3/1M · out $19→$12/1M · −36.8%
-- `inferenceapis/glm-5.3` — in $1.82→$1.64/1M · out $5.72→$5.15/1M · −9.9%
-- `inferenceapis/zai-org/GLM-5.3` — in $1.82→$1.64/1M · out $5.72→$5.15/1M · −9.9%
-- `inferenceapis/deepseek-ai/DeepSeek-V4-Pro-0813` — in $1.72→$1.7/1M · out $5.15→$3.4/1M · −1.2%
+**New models**
+- `fireworks_ai/accounts/fireworks/models/hy4p1-flash` — in $0.07 · out $0.281/1M
+- `huawei_maas/deepseek-v4.1-flash-1214` — in $0.3 · out $1.2/1M
+- `soniox/stt-rt-preview` — in $4 · out —/1M
+- `soniox/stt-rt-preview-v2` — in $4 · out —/1M
+- `soniox/stt-rt-v3` — in $4 · out —/1M
+- `soniox/stt-rt-v3-preview` — in $4 · out —/1M
+- `soniox/stt-rt-v4` — in $4 · out —/1M
+- `soniox/stt-rt-v5` — in $4 · out —/1M
+- `soniox/stt-rt-v6` — in $4 · out —/1M
 
 **Price increases**
-- `opencode_go/qwen3.8-flash` — out $0.47→$0.47/1M · +0.0%
+- `bedrock_mantle/openai.gpt-daybreak-blue-5.6-sol` — in $4.4→$5.5/1M · out $22→$33/1M · +50.0%
+- `us.openai.gpt-daybreak-blue-5.6-sol` — in $4.4→$5.5/1M · out $22→$33/1M · +50.0%
+- `global.openai.gpt-daybreak-blue-5.6-sol` — in $4→$5/1M · out $20→$30/1M · +50.0%
 <!-- price-diff:end -->
 
 > Rules: every priced model from the [LiteLLM community price file](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json) (5,000+ models, all providers), snapshotted daily; diff vs the previous snapshot.
