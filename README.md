@@ -9,24 +9,11 @@
 ## Today
 
 <!-- price-diff:start -->
-**2026-12-26** — 5543 priced models tracked (source: litellm)
-🆕 **New models: 9** · 📉 **Drops: 0** · 📈 **Increases: 3** · 🚪 Removed: 0
+**2026-12-27** — 5544 priced models tracked (source: litellm)
+🆕 **New models: 1** · 📉 **Drops: 0** · 📈 **Increases: 0** · 🚪 Removed: 0
 
 **New models**
-- `fireworks_ai/accounts/fireworks/models/hy4p1-flash` — in $0.07 · out $0.281/1M
-- `huawei_maas/deepseek-v4.1-flash-1214` — in $0.3 · out $1.2/1M
-- `soniox/stt-rt-preview` — in $4 · out —/1M
-- `soniox/stt-rt-preview-v2` — in $4 · out —/1M
-- `soniox/stt-rt-v3` — in $4 · out —/1M
-- `soniox/stt-rt-v3-preview` — in $4 · out —/1M
-- `soniox/stt-rt-v4` — in $4 · out —/1M
-- `soniox/stt-rt-v5` — in $4 · out —/1M
-- `soniox/stt-rt-v6` — in $4 · out —/1M
-
-**Price increases**
-- `bedrock_mantle/openai.gpt-daybreak-blue-5.6-sol` — in $4.4→$5.5/1M · out $22→$33/1M · +50.0%
-- `us.openai.gpt-daybreak-blue-5.6-sol` — in $4.4→$5.5/1M · out $22→$33/1M · +50.0%
-- `global.openai.gpt-daybreak-blue-5.6-sol` — in $4→$5/1M · out $20→$30/1M · +50.0%
+- `lyceum/z-ai/glm-5.4` — in $1.4 · out $4.4/1M
 <!-- price-diff:end -->
 
 > Rules: every priced model from the [LiteLLM community price file](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json) (5,000+ models, all providers), snapshotted daily; diff vs the previous snapshot.
