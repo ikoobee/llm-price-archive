@@ -9,11 +9,26 @@
 ## Today
 
 <!-- price-diff:start -->
-**2026-12-27** — 5544 priced models tracked (source: litellm)
-🆕 **New models: 1** · 📉 **Drops: 0** · 📈 **Increases: 0** · 🚪 Removed: 0
+**2026-12-28** — 5556 priced models tracked (source: litellm)
+🆕 **New models: 12** · 📉 **Drops: 1** · 📈 **Increases: 1** · 🚪 Removed: 0
 
-**New models**
-- `lyceum/z-ai/glm-5.4` — in $1.4 · out $4.4/1M
+**New models** (top 10 shown)
+- `opencode/gemini-decision-1` — in $0.1 · out $0/1M
+- `opencode/gemini-decision-2` — in $0.1 · out $0/1M
+- `opencode/gpt-6-luna-decision` — in $0.1 · out $0/1M
+- `opencode/jev-1.13` — in $0.042 · out $0/1M
+- `opencode/jev-1.13-free` — in $0 · out $0/1M
+- `opencode/jev-1.14` — in $0.042 · out $0/1M
+- `opencode/jev-1.16` — in $0.021 · out $0/1M
+- `perplexity/anthropic/claude-opus-5-6` — in $4 · out $20/1M
+- `perplexity/google/gemini-helium` — in $1.5 · out $7.5/1M
+- `perplexity/guardian-1-decider` — in $0.02 · out $0/1M
+
+**Price drops**
+- `embed-multilingual-light-v3.0` — in $100→$0.1/1M · −99.9%
+
+**Price increases**
+- `together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot` — in $0.06→$0.075/1M · out $0.24→$0.3/1M · +25.0%
 <!-- price-diff:end -->
 
 > Rules: every priced model from the [LiteLLM community price file](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json) (5,000+ models, all providers), snapshotted daily; diff vs the previous snapshot.
