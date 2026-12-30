@@ -11,14 +11,14 @@
 ## 今日价格动态
 
 <!-- price-diff:start -->
-**2026-12-29** — 5560 priced models tracked (source: litellm)
+**2026-12-30** — 5564 priced models tracked (source: litellm)
 🆕 **New models: 4** · 📉 **Drops: 0** · 📈 **Increases: 0** · 🚪 Removed: 0
 
 **New models**
-- `databricks/system.ai.claude-fable-5-1-pre-efs-zdr` — in $10 · out $50/1M
-- `databricks/system.ai.claude-fable-5-2-pre-efs-zdr` — in $8 · out $40/1M
-- `fireworks_ai/accounts/fireworks/routers/glm-5p4-spot` — in $0.7 · out $2.2/1M
-- `wandb/thinkingmachines/Inkling-2-Small` — in $0.3 · out $1/1M
+- `fireworks_ai/accounts/fireworks/models/drex` — in $0.035 · out $0/1M
+- `fireworks_ai/accounts/fireworks/routers/muse-spark-open-ultrafast` — in $3.125 · out $10.625/1M
+- `gnani/evon-v3.5` — in $0.1506 · out $0.5915/1M
+- `oathbreaker/oathbreaker-hy4.1-flash` — in $0.16 · out $0.48/1M
 <!-- price-diff:end -->
 
 > 规则：[LiteLLM 社区价格文件](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json)（5000+ 型号，覆盖全部主流厂商）每日快照，与上一快照比对。
