@@ -11,14 +11,19 @@
 ## 今日价格动态
 
 <!-- price-diff:start -->
-**2026-12-30** — 5564 priced models tracked (source: litellm)
-🆕 **New models: 4** · 📉 **Drops: 0** · 📈 **Increases: 0** · 🚪 Removed: 0
+**2026-12-31** — 5573 priced models tracked (source: litellm)
+🆕 **New models: 9** · 📉 **Drops: 0** · 📈 **Increases: 0** · 🚪 Removed: 0
 
 **New models**
-- `fireworks_ai/accounts/fireworks/models/drex` — in $0.035 · out $0/1M
-- `fireworks_ai/accounts/fireworks/routers/muse-spark-open-ultrafast` — in $3.125 · out $10.625/1M
-- `gnani/evon-v3.5` — in $0.1506 · out $0.5915/1M
-- `oathbreaker/oathbreaker-hy4.1-flash` — in $0.16 · out $0.48/1M
+- `fireworks_ai/accounts/fireworks/models/kimi-k3p2-flash` — in $0.3 · out $1.2/1M
+- `fireworks_ai/accounts/fireworks/models/nemotron-3p5-super-vl` — in $0.2 · out $0.5/1M
+- `fireworks_ai/accounts/fireworks/models/ultramarine-1p5-flash` — in $0.3 · out $1/1M
+- `fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-flex` — in $1 · out $5/1M
+- `fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-flex` — in $0.15 · out $0.6/1M
+- `fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-spot` — in $0.15 · out $0.6/1M
+- `fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-us` — in $0.375 · out $1.5/1M
+- `nebius/deepseek-ai/DeepSeek-V4.1-Flash-1214` — in $0.3 · out $1.2/1M
+- `oathbreaker/oathbreaker-muse-glimmer-1.5` — in $0.16 · out $0.48/1M
 <!-- price-diff:end -->
 
 > 规则：[LiteLLM 社区价格文件](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json)（5000+ 型号，覆盖全部主流厂商）每日快照，与上一快照比对。
