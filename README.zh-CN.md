@@ -11,38 +11,16 @@
 ## 今日价格动态
 
 <!-- price-diff:start -->
-**2027-01-01** — 5641 priced models tracked (source: litellm)
-🆕 **New models: 68** · 📉 **Drops: 4** · 📈 **Increases: 38** · 🚪 Removed: 0
+**2027-01-02** — 5641 priced models tracked (source: litellm)
+🆕 **New models: 0** · 📉 **Drops: 0** · 📈 **Increases: 6** · 🚪 Removed: 0
 
-**New models** (top 10 shown)
-- `databricks/system.ai.bge-large-en` — in $0.1 · out $0/1M
-- `databricks/system.ai.claude-fable-5` — in $10 · out $50/1M
-- `databricks/system.ai.claude-fable-5-1` — in $10 · out $50/1M
-- `databricks/system.ai.claude-haiku-4-5` — in $1 · out $5/1M
-- `databricks/system.ai.claude-haiku-5-5` — in $0.1 · out $0.5/1M
-- `databricks/system.ai.claude-opus-4-1` — in $15 · out $75/1M
-- `databricks/system.ai.claude-opus-4-5` — in $5 · out $25/1M
-- `databricks/system.ai.claude-opus-4-6` — in $5 · out $25/1M
-- `databricks/system.ai.claude-opus-4-7` — in $5 · out $25/1M
-- `databricks/system.ai.claude-opus-4-8` — in $5 · out $25/1M
-
-**Price drops**
-- `databricks/databricks-claude-opus-4` — out $75.0001→$75/1M · −0.0%
-- `databricks/databricks-claude-opus-4-1` — out $75.0001→$75/1M · −0.0%
-- `databricks/databricks-gpt-5-5-pro` — out $180.0001→$180/1M · −0.0%
-- `databricks/databricks-gpt-5-4-pro` — out $180.0001→$180/1M · −0.0%
-
-**Price increases** (top 10 by relative change)
-- `perplexity_orchestrator/perplexity/glm-5.3-flash` — in $0→$0.15/1M · out $0→$0.5/1M · +100.0%
-- `gemini-3.8-flash` — in $0.75→$1.5/1M · out $3.75→$7.5/1M · +100.0%
-- `gemini/gemini-flash-latest` — in $0.75→$1.5/1M · out $3.75→$7.5/1M · +100.0%
-- `typesafe/jev-1.16.0` — in $0.021→$0.042/1M · +100.0%
-- `vercel_ai_gateway/typesafe-ai/jev-1.16.0` — in $0.021→$0.042/1M · +100.0%
-- `gemini/gemini-3.8-flash` — in $0.75→$1.5/1M · out $3.75→$7.5/1M · +100.0%
-- `vertex_ai/gemini-3.6-flash` — in $0.75→$1.5/1M · out $3.75→$7.5/1M · +100.0%
-- `vertex_ai/gemini-3.7-flash` — in $0.75→$1.5/1M · out $3.75→$7.5/1M · +100.0%
-- `vertex_ai/gemini-robotics-er-2-streaming-preview` — in $1→$2/1M · out $5→$10/1M · +100.0%
-- `gemini-3.6-flash` — in $0.75→$1.5/1M · out $3.75→$7.5/1M · +100.0%
+**Price increases**
+- `gemini/gemini-3.7-flash` — in $0.75→$1.5/1M · out $3.75→$7.5/1M · +100.0%
+- `opencode/gemini-3.7-flash` — in $0.75→$1.5/1M · out $3.75→$7.5/1M · +100.0%
+- `opencode/gemini-3.6-flash` — in $0.75→$1.5/1M · out $3.75→$7.5/1M · +100.0%
+- `opencode/gemini-3.8-flash-tts` — in $0.5→$1/1M · out $9→$18/1M · +100.0%
+- `opencode/gemini-3.8-flash` — in $0.75→$1.5/1M · out $3.75→$7.5/1M · +100.0%
+- `opencode/gemini-3.8-flash-lite-tts` — in $0.5→$1/1M · out $6→$12/1M · +100.0%
 <!-- price-diff:end -->
 
 > 规则：[LiteLLM 社区价格文件](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json)（5000+ 型号，覆盖全部主流厂商）每日快照，与上一快照比对。
